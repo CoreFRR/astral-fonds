@@ -1,0 +1,738 @@
+{
+ "v": 1,
+ "fonds": [
+  {
+   "id": "montagnes",
+   "name": "Montagnes bleues",
+   "cat": "nature",
+   "kind": "image",
+   "file": {
+    "path": "images/montagnes.webp",
+    "sha": "4b63f239971aca9b1b582f941337f6b21e15ceb1c306b6fd63b734ac471746ba",
+    "size": 36822
+   },
+   "thumb": {
+    "path": "vignettes/montagnes.webp",
+    "sha": "8db493f14ba69b0fd414960b32e377012e90dcc5f22fd7f0c198ac3f9f13a058",
+    "size": 4462
+   }
+  },
+  {
+   "id": "bulles",
+   "name": "Bulles des profondeurs",
+   "cat": "nature",
+   "kind": "scene",
+   "bg": "#02101f",
+   "layers": [
+    {
+     "id": "ls106k0z",
+     "type": "gradient",
+     "name": "Dégradé",
+     "visible": true,
+     "p": {
+      "kind": "linear",
+      "c1": "#02101f",
+      "c2": "#064a6e",
+      "three": true,
+      "c3": "#1fa3b8",
+      "angle": 180,
+      "spin": 0,
+      "shift": 0
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "l7ycrbfk",
+     "type": "bubbles",
+     "name": "Bulles",
+     "visible": true,
+     "p": {
+      "count": 45,
+      "size": 36,
+      "speed": 0.8,
+      "wobble": 1.2,
+      "color": "#9bdcff"
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "lbs9o3ly",
+     "type": "fx-rays",
+     "name": "Rayons de lumière",
+     "visible": true,
+     "p": {
+      "amount": 0.35,
+      "scope": "all",
+      "color": "#bff4ff",
+      "count": 12,
+      "width": 0.35,
+      "speed": 0.1,
+      "ox": 50,
+      "oy": -5
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "limzlhni",
+     "type": "vignette",
+     "name": "Vignettage",
+     "visible": true,
+     "p": {
+      "color": "#000000",
+      "amount": 0.4,
+      "size": 0.65
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    }
+   ],
+   "thumb": {
+    "path": "vignettes/bulles.webp",
+    "sha": "e81e6127b9378da2a5291b05174d11d9f059db891ed722f008e6572211d32ba1",
+    "size": 4758
+   }
+  },
+  {
+   "id": "jardin-zen",
+   "name": "Jardin zen",
+   "cat": "calm",
+   "kind": "scene",
+   "bg": "#122019",
+   "layers": [
+    {
+     "id": "lryq8u58",
+     "type": "gradient",
+     "name": "Dégradé",
+     "visible": true,
+     "p": {
+      "kind": "linear",
+      "c1": "#122019",
+      "c2": "#2c4a3a",
+      "three": true,
+      "c3": "#6d8f6b",
+      "angle": 200,
+      "spin": 0,
+      "shift": 0
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "lt1ado3g",
+     "type": "ripples",
+     "name": "Ondes sur l’eau",
+     "visible": true,
+     "p": {
+      "color": "#d8f0d0",
+      "rate": 0.6,
+      "speed": 1,
+      "size": 1,
+      "rings": 3,
+      "thickness": 1.6
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "lbn2a7zd",
+     "type": "petals",
+     "name": "Pétales et feuilles",
+     "visible": true,
+     "p": {
+      "shape": "petal",
+      "count": 22,
+      "size": 11,
+      "speed": 0.5,
+      "wind": 0.3,
+      "c1": "#ffc2d4",
+      "c2": "#ff8fab"
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "ltn7bmg8",
+     "type": "vignette",
+     "name": "Vignettage",
+     "visible": true,
+     "p": {
+      "color": "#000000",
+      "amount": 0.4,
+      "size": 0.65
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    }
+   ],
+   "thumb": {
+    "path": "vignettes/jardin-zen.webp",
+    "sha": "96d2ac45ef5c550fba7efaa0cb17684c3330e99f08fd3aaed7d0dbc806d0dadb",
+    "size": 2546
+   }
+  },
+  {
+   "id": "feu-de-camp",
+   "name": "Feu de camp",
+   "cat": "calm",
+   "kind": "scene",
+   "bg": "#05060d",
+   "layers": [
+    {
+     "id": "l61i7wz6",
+     "type": "shader",
+     "name": "Shader (GLSL)",
+     "visible": true,
+     "p": {
+      "preset": "fire",
+      "speed": 0.7,
+      "quality": 0.6
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "lbg6c35l",
+     "type": "fx-embers",
+     "name": "Braises",
+     "visible": true,
+     "p": {
+      "amount": 0.9,
+      "scope": "all",
+      "count": 50,
+      "size": 3,
+      "speed": 1,
+      "color": "#ff7a1a",
+      "wind": 0.2
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "lxxxqa4l",
+     "type": "vignette",
+     "name": "Vignettage",
+     "visible": true,
+     "p": {
+      "color": "#000000",
+      "amount": 0.5,
+      "size": 0.65
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    }
+   ],
+   "thumb": {
+    "path": "vignettes/feu-de-camp.webp",
+    "sha": "7da3948a0685d37607fa5306e180b2c2fd3f5784cd7cef6aae48db9107911774",
+    "size": 3016
+   }
+  },
+  {
+   "id": "anneaux",
+   "name": "Anneaux hypnotiques",
+   "cat": "abstract",
+   "kind": "scene",
+   "bg": "#05060d",
+   "layers": [
+    {
+     "id": "lpw99lj4",
+     "type": "shader",
+     "name": "Shader (GLSL)",
+     "visible": true,
+     "p": {
+      "preset": "rings",
+      "speed": 0.4,
+      "quality": 0.6
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "l572hs2m",
+     "type": "vignette",
+     "name": "Vignettage",
+     "visible": true,
+     "p": {
+      "color": "#000000",
+      "amount": 0.4,
+      "size": 0.65
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    }
+   ],
+   "thumb": {
+    "path": "vignettes/anneaux.webp",
+    "sha": "ca0191b3e9f4cd096d8d2a118fe6d02986eb5f6de10add2839e5223e48fcba1a",
+    "size": 5048
+   }
+  },
+  {
+   "id": "aurore-rose",
+   "name": "Aurore rose",
+   "cat": "space",
+   "kind": "scene",
+   "bg": "#0a0414",
+   "layers": [
+    {
+     "id": "lohxre4m",
+     "type": "gradient",
+     "name": "Dégradé",
+     "visible": true,
+     "p": {
+      "kind": "linear",
+      "c1": "#0a0414",
+      "c2": "#2a0b3a",
+      "three": true,
+      "c3": "#4a1040",
+      "angle": 180,
+      "spin": 0,
+      "shift": 0
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "lw7u65tk",
+     "type": "stars",
+     "name": "Étoiles",
+     "visible": true,
+     "p": {
+      "count": 180,
+      "speed": 0.1,
+      "size": 1.4,
+      "color": "#ffffff",
+      "twinkle": 0.6,
+      "shooting": true
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "lea31dzs",
+     "type": "aurora",
+     "name": "Aurore",
+     "visible": true,
+     "p": {
+      "c1": "#ff5fa2",
+      "c2": "#c084fc",
+      "c3": "#fb7185",
+      "speed": 1,
+      "intensity": 1,
+      "size": 1
+     },
+     "opacity": 1,
+     "blend": "screen",
+     "blur": 8,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "lf2lb3r1",
+     "type": "vignette",
+     "name": "Vignettage",
+     "visible": true,
+     "p": {
+      "color": "#000000",
+      "amount": 0.4,
+      "size": 0.65
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    }
+   ],
+   "thumb": {
+    "path": "vignettes/aurore-rose.webp",
+    "sha": "0a1b19b899881a5e0b21360507d2777a1f5f09c4bb06d2d0c15c46b544bb1d37",
+    "size": 3362
+   }
+  },
+  {
+   "id": "onde-sonore",
+   "name": "Onde sonore",
+   "cat": "music",
+   "kind": "scene",
+   "bg": "#04101a",
+   "layers": [
+    {
+     "id": "l7m8p3l2",
+     "type": "gradient",
+     "name": "Dégradé",
+     "visible": true,
+     "p": {
+      "kind": "linear",
+      "c1": "#04101a",
+      "c2": "#0b2a3a",
+      "three": true,
+      "c3": "#0d3b3f",
+      "angle": 160,
+      "spin": 0,
+      "shift": 0
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "lbxgsizi",
+     "type": "visualizer",
+     "name": "Visualiseur audio",
+     "visible": true,
+     "p": {
+      "style": "wave",
+      "count": 48,
+      "gain": 1.4,
+      "height": 0.3,
+      "thickness": 6,
+      "c1": "#4ff8d2",
+      "c2": "#38bdf8",
+      "pos": "center",
+      "radius": 1,
+      "spin": 0.5,
+      "glow": 0.5,
+      "idle": true
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    },
+    {
+     "id": "ltdxpr8v",
+     "type": "vignette",
+     "name": "Vignettage",
+     "visible": true,
+     "p": {
+      "color": "#000000",
+      "amount": 0.4,
+      "size": 0.65
+     },
+     "opacity": 1,
+     "blend": "normal",
+     "blur": 0,
+     "brightness": 1,
+     "contrast": 1,
+     "saturate": 1,
+     "hue": 0,
+     "scale": 1,
+     "x": 0,
+     "y": 0,
+     "parallax": 0,
+     "rotate": 0,
+     "tempo": 1,
+     "react": {
+      "target": "none",
+      "amount": 0.5,
+      "source": "audio"
+     }
+    }
+   ],
+   "thumb": {
+    "path": "vignettes/onde-sonore.webp",
+    "sha": "095a2af6782737289fd5e6058a184985860ce7f3087a7ab033c4bab069ea9296",
+    "size": 2720
+   }
+  }
+ ]
+}
